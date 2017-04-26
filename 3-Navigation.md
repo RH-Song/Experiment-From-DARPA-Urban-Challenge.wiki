@@ -1,1 +1,5 @@
-Details about navigation.
+This part has three articles.
+
+- [The VictorTango Architecture for Autonomous Navigation in the DARPA Urban Challenge]()
+- [Real-time Obstacles Avoidance for Vehicles in the Urban Challenge]()
+- [Planning Continuous Curvature Paths Using Constructive Ploylines]()
